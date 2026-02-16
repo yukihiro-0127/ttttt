@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AND BEYOND マーケティングへのお問い合わせ。マーケティングに関するご相談はこちらから。">
+  <title>お問い合わせ | AND BEYOND マーケティング</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="logo-mark">AB</span>
+        <span class="logo-text">AND BEYOND</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">ホーム</a></li>
+          <li><a href="about.html" class="nav__link">会社概要</a></li>
+          <li><a href="services.html" class="nav__link">サービス</a></li>
+          <li><a href="works.html" class="nav__link">実績</a></li>
+          <li><a href="blog.html" class="nav__link">ブログ</a></li>
+          <li><a href="contact.html" class="nav__link nav__link--cta active">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <p class="page-header__label">CONTACT</p>
+      <h1 class="page-header__title">お問い合わせ</h1>
+      <p class="page-header__breadcrumb"><a href="index.html">ホーム</a> / お問い合わせ</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact__grid">
+        <!-- Info -->
+        <div class="contact__info fade-in">
+          <h3>お気軽にご相談ください</h3>
+          <p>マーケティングに関するお悩みやご質問がございましたら、お気軽にお問い合わせください。経験豊富なコンサルタントが、貴社の課題に合わせた最適なソリューションをご提案いたします。</p>
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon">&#128222;</div>
+            <div class="contact__detail-text">
+              <strong>お電話</strong>
+              <span>03-1234-5678（平日 9:00 - 18:00）</span>
+            </div>
+          </div>
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon">&#9993;</div>
+            <div class="contact__detail-text">
+              <strong>メール</strong>
+              <span>info@and-beyond.co.jp</span>
+            </div>
+          </div>
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon">&#128205;</div>
+            <div class="contact__detail-text">
+              <strong>所在地</strong>
+              <span>〒100-0001 東京都千代田区丸の内1-1-1 ABビル 10F</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="contact-form fade-in" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label>お名前 <span class="required">*</span></label>
+              <input type="text" name="name" placeholder="山田 太郎" required>
+            </div>
+            <div class="form-group">
+              <label>会社名 <span class="required">*</span></label>
+              <input type="text" name="company" placeholder="株式会社○○" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>メールアドレス <span class="required">*</span></label>
+              <input type="email" name="email" placeholder="example@company.co.jp" required>
+            </div>
+            <div class="form-group">
+              <label>電話番号</label>
+              <input type="tel" name="phone" placeholder="03-1234-5678">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>ご相談内容 <span class="required">*</span></label>
+            <select name="category" required>
+              <option value="">選択してください</option>
+              <option value="digital-ads">デジタル広告運用について</option>
+              <option value="seo">SEO対策について</option>
+              <option value="sns">SNSマーケティングについて</option>
+              <option value="content">コンテンツマーケティングについて</option>
+              <option value="branding">ブランディングについて</option>
+              <option value="dx">マーケティングDXについて</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>ご予算（月額）</label>
+            <select name="budget">
+              <option value="">選択してください</option>
+              <option value="~30">30万円未満</option>
+              <option value="30-50">30万円〜50万円</option>
+              <option value="50-100">50万円〜100万円</option>
+              <option value="100-300">100万円〜300万円</option>
+              <option value="300~">300万円以上</option>
+              <option value="undecided">未定</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>お問い合わせ内容 <span class="required">*</span></label>
+            <textarea name="message" placeholder="現在の課題やご要望をお聞かせください。" required></textarea>
+          </div>
+
+          <div class="form-checkbox">
+            <input type="checkbox" id="privacy" name="privacy" required>
+            <label for="privacy"><a href="#">プライバシーポリシー</a>に同意の上、送信してください。</label>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block">送信する</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map area (placeholder) -->
+  <section style="background: var(--color-bg-light); padding: 0;">
+    <div style="width: 100%; height: 400px; background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%); display: flex; align-items: center; justify-content: center; color: var(--color-text-lighter); font-size: 1.2rem;">
+      Google Maps エリア
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span class="logo-mark">AB</span>
+            <span class="logo-text">AND BEYOND</span>
+          </a>
+          <p class="footer__description">データドリブンなマーケティングで、<br>ビジネスの成長を加速させます。</p>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__nav-group">
+            <h4 class="footer__nav-title">サービス</h4>
+            <ul>
+              <li><a href="services.html#digital-ads">デジタル広告運用</a></li>
+              <li><a href="services.html#seo">SEO対策</a></li>
+              <li><a href="services.html#sns">SNSマーケティング</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-group">
+            <h4 class="footer__nav-title">会社情報</h4>
+            <ul>
+              <li><a href="about.html">会社概要</a></li>
+              <li><a href="works.html">実績</a></li>
+              <li><a href="blog.html">ブログ</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-group">
+            <h4 class="footer__nav-title">お問い合わせ</h4>
+            <ul>
+              <li><a href="contact.html">お問い合わせフォーム</a></li>
+              <li><a href="tel:03-1234-5678">03-1234-5678</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 AND BEYOND Inc. All Rights Reserved.</p>
+        <div class="footer__links">
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">利用規約</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="ページトップへ戻る">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
